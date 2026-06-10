@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALEX MUENDO KYALO | Premium Web Designer & Developer</title>
+    <!-- FontAwesome for clean social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Colorful Premium Theme Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* CHANGED: Rich, vibrant premium rainbow gradient background */
+        body {
+            background: linear-gradient(135deg, #ff007f, #ff7b00, #ffea00, #00ff7b, #0077ff, #7a00ff);
+            background-size: 400% 400%;
+            animation: rainbowShift 15s ease infinite;
+            color: #ffffff; /* High-contrast white for crisp text readability over color */
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        @keyframes rainbowShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* CHANGED: Elegant glassmorphism header with a colorful neon bottom-border */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(15, 23, 42, 0.75); /* Dark sleek backdrop to contrast the body */
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid transparent;
+            border-image: linear-gradient(to right, #ff0055, #00ffcc, #9900ff) 1;
+        }
+
+        header .logo {
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #e2e8f0;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        nav a:hover {
+            color: #00ffcc; /* Neon cyan hover effect */
+            text-shadow: 0 0 8px rgba(0, 255, 204, 0.6);
+        }
+
+        /* Hero Section Layout */
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+            padding: 60px 8%;
+            background: rgba(15, 23, 42, 0.4); /* Transparent shading layer */
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* CHANGED: Glowing Neon Image Frame */
+        .profile-pic {
+            width: 100%;
+            max-width: 340px;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 0 30px rgba(0, 255, 204, 0.4), 0 0 60px rgba(255, 0, 127, 0.2);
+            border: 3px solid #ffffff; 
+            object-fit: cover;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Typography Focused on Web Design Profession */
+        .hero-content h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.15;
+            margin: 12px 0 24px 0;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* CHANGED: Rainbow gradient text accent badge */
+        .badge {
+            background: linear-gradient(45deg, #ff0055, #ff9900, #00ffcc);
+            color: #ffffff;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(255, 0, 85, 0.3);
+        }
+
+        /* Regulated, clear paragraph layouts */
+        .intro-text {
+            font-size: 1.15rem;
+            color: #f1f5f9;
+            margin-bottom: 24px;
+            font-weight: 400;
+            text-shadow: 0 1px 5px rgba(0,0,0,0.2);
+        }
+
+        .intro-text-secondary {
+            font-size: 1.05rem;
+            color: #cbd5e1;
+            margin-bottom: 24px;
+            text-shadow: 0 1px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Structured Capabilities Grid */
+        .skills-section {
+            padding: 80px 8%;
+            background: rgba(15, 23, 42, 0.65); /* Dark gloss to pop out cards */
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .skills-section h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 45px;
+            color: #ffffff;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* CHANGED: Clean translucent cards with solid readability */
+        .skill-card {
+            background: rgba(255, 255, 255, 0.95); /* Solid bright backdrop inside cards for readability */
+            padding: 35px 25px;
+            border-radius: 12px;
+            border: 2px solid transparent;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 255, 204, 0.3);
+            border-color: #00ffcc;
+        }
+
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            background: #eff6ff;
+            color: #2563eb;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            border: 1px solid #dbeafe;
+        }
+
+        .skill-card h3 {
+            font-size: 1.25rem;
+            color: #0f172a; /* Deep contrast title inside cards */
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .skill-card p {
+            color: #475569; /* Slate grey body copy for readability */
+            font-size: 0.95rem;
+        }
+
+        /* CHANGED: Beautiful solid deep backdrop matching header style */
+        footer {
+            padding: 60px 8% 40px 8%;
+            background: #0f172a; 
+            border-top: 2px solid transparent;
+            border-image: linear-gradient(to right, #00ffcc, #9900ff, #ff0055) 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            width: 100%;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 16px;
+        }
+
+        .social-icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            color: #94a3b8; 
+            font-size: 1.15rem;
+            text-decoration: none;
+            background: #1e293b; 
+            border: 1px solid #334155;
+            transition: all 0.2s ease;
+        }
+
+        .social-icon:hover {
+            transform: translateY(-3px);
+            color: #ffffff;
+        }
+
+        .social-icon.whatsapp:hover { background: #25d366; border-color: #25d366; }
+        .social-icon.facebook:hover { background: #1877f2; border-color: #1877f2; }
+        .social-icon.instagram:hover { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-color: transparent; }
+        .social-icon.tiktok:hover { background: #000000; border-color: #000000; }
+
+        footer p {
+            color: #64748b;
+            font-size: 0.9rem;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        /* Responsive Adaptive Layout */
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            .hero-image { order: -1; }
+            .hero-content h1 { font-size: 2.5rem; }
+            header { padding: 20px 5%; }
+            .hero, .skills-section { padding: 50px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="logo">ALTECH COMP</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#expertise">Services</a>
+        </nav>
+    </header>
+
+    <!-- About / Hero Section -->
+    <section id="about" class="hero">
+        <div class="hero-container">
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=600&auto=format&fit=crop" alt="Banner" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+
+
+
+            </div>
+            <div class="hero-content">
+                <span class="badge">Web Designer & UI/UX Specialist</span>
+                <h1>ALEX MUENDO KYALO</h1>
+                <p class="intro-text">
+                    I am a professional in <b>ICT</b> and also web designer specializing in crafting premium, high-converting digital interfaces. By balancing clean user experiences with technical structural coding, I transform creative concepts into standard enterprise-grade websites that command attention and establish trust instantly.
+                </p>
+                <p class="intro-text-secondary">
+                    My design system architecture fuses pixel-perfect visual layouts with deeply optimized backends. Every asset I engineer is tailored to look pristine on all device screens while remaining incredibly secure, exceptionally fast, and structured to grow alongside your brand.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Services Dashboard -->
+    <section id="expertise" class="skills-section">
+        <h2>Professional Services</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
+                <h3>Premium Web Design</h3>
+                <p>Creating beautiful, high-end layouts tailored exactly to target audiences, ensuring premium standard branding and flawless visual appeal across all device monitors.</p>
+            </div>
+            <div class="skill-card">
+                <div class="icon-box"><i class="fas fa-code"></i></div>
+                <h3>Programming and coding</h3>
+                <p>Developing highly efficient code backends, focusing on clean logic execution, semantic frameworks, and cross-platform infrastructure stability.</p>
+            </div>
+            <div class="skill-card">
+                <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                <h3>System Architecture</h3>
+                <p>Configuring secure server environments and deploying network auditing practices to protect corporate data assets with absolute integrity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Social Footer Section -->
+    <footer>
+        <div class="footer-socials">
+            <a href="https://wa.me/254790126019" target="_blank" class="social-icon whatsapp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/search/top/?q=Kyalo%20M%20Alex" target="_blank" class="social-icon facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.indigo.com" target="_blank" class="social-icon instagram" title="Instagram"><i class="fab fa-indigo"></i></a>
+            <a href="https://www.tiktok.com/@aleckoh69" target="_blank" class="social-icon tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p>&copy; 2026 ALEX MUENDO KYALO | Powered by ALTECH COMP. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
